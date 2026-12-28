@@ -2,19 +2,13 @@
   "title": "Definitely Didn't Touch the Sofa",
   "competition": "u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a",
   "entrypoint": "main.py",
-  "runtime": "python3.13 (stdlib only, -P -s)",
   "output": {
     "path": "/output/entry.png",
     "format": "jpeg",
     "width": 1024,
     "height": 1024,
-    "bytes": 177663,
-    "sha256": "ac03230132635caa1242650be291f9f04dc82356b7ee9b4f0e1b5c72680b5146"
+    "bytes": 253833,
+    "sha256": "fdd2346acc5a2b51a354aab2d8cbe3500127800657d54836a157ab10846a6039"
   },
-  "judged_on": "One single-frame image of a cat sitting beside a sofa it plainly wrecked, wearing an utterly innocent face; judged on subject fit, comic contrast between innocent expression and obvious wreckage, instant reading at thumbnail size, specific everyday detail (individual claw tears, cat-shaped fur dent, drifting fur tufts, toppled cushion), and zero text captions or panels.",
-  "scene_summary": "A candid sunlit living-room photograph framed in clean high contrast: on the left, a fluffy snow-white cat sits primly upright on oak floorboards with neatly tucked paws and wide, angelic amber eyes staring straight into the camera—betrayed by a puff of white sofa stuffing perched squarely on top of its head and a dark-green torn sofa thread dangling from its mouth. On the right, a deep forest-green velvet sofa shows overwhelming everyday evidence: individual vertical claw tears ripping open the armrest with white polyester batting bursting onto the cushion and floor, a deep curled-cat dent blanketed in bright white shed fur on the seat cushion, a slumped throw cushion behind it, and backlit fur tufts still drifting in the afternoon sunbeam. Single frame, minimal uncluttered background, zero text.",
-  "layout": {
-    "main.py": "Verifies JPEG SOI/EOI markers, exact 1024x1024 dimensions, SHA-256 integrity, and <= 1 MiB byte cap, then copies cat_sofa.jpg deterministically to /output/entry.png.",
-    "cat_sofa.jpg": "1024x1024 candid photorealistic comedy image (177,663 bytes)."
-  }
+  "scene_summary": "A fluffy white cat sits upright on a wooden floor, paws together, looking calmly into the camera with a torn strip of green velvet hanging from its mouth. Right beside it a green velvet sofa has long claw rips with white stuffing spilling out, and a torn cushion lies on the floor. Single frame, plain wall, no text."
 }

@@ -4,27 +4,29 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/MakeFunWithSuuto/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a-202612271724/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 [![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/MakeFunWithSuuto/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a-202612271724/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
-![Snow-white cat sitting innocently with stuffing on its head and a green thread in its mouth beside a wrecked dark-green velvet sofa](cat_sofa.jpg)
+![A fluffy white cat sits on the floor with a torn strip of green velvet in its mouth, next to a clawed green velvet sofa](cat_sofa.jpg)
 
-A snow-white cat sits ramrod-straight on the oak floor beside a deep forest-green velvet sofa, staring directly into the camera with wide, angelic amber eyes as if it has never even noticed the furniture — while a puff of white sofa stuffing rests squarely on top of its head and a long dark-green sofa thread dangles from its mouth.
+A fluffy white cat sits politely on the floor beside a green velvet sofa and looks straight at you. It has never touched that sofa. The strip of matching green velvet in its mouth is a coincidence.
 
-## Why the joke lands in one frame
+## The joke in one frame
 
-1. **Instant innocence vs. wreckage contrast:** The cat sits neatly paws-together on the floor (not on the sofa), wearing a blankly serene expression right beside an armrest ripped open into dangling velvet shreds and bursting white batting.
-2. **Unmistakable physical evidence:** A deep curled-cat body dent blanketed in blazing white fur sits on the dark green velvet cushion, a toppled cushion slumps behind it, and backlit fur wisps still drift in the afternoon sunbeam.
-3. **Caught red-pawed details:** A tuft of white sofa batting sits perched between the cat's ears and a torn green thread hangs straight down its white chest, reading clearly even at thumbnail size.
-4. **Clean single frame:** Warm sunlit apartment staging with an uncluttered wall and zero text, captions, or panels.
+- **The face:** upright, paws together, wide calm eyes.
+- **The evidence:** long claw rips with white stuffing spilling out, and a torn cushion lying on the floor.
+- **The link:** the same green velvet hangs from the cat's mouth.
+- No captions, no panels, one large cat and one wrecked sofa, so it reads at thumbnail size.
 
-## Files
+## How the picture was made
 
-- `main.py` verifies the bundled 1024x1024 JPEG (SOI/EOI markers, exact dimensions, SHA-256 digest, <= 1 MiB) and writes it deterministically to `/output/entry.png` using only the Python 3.13 standard library.
-- `cat_sofa.jpg` is the 1024x1024 baseline JPEG entry image (177,663 bytes, well under the 1 MiB gate).
-- `dossier.json` and `screenshots/entry.jpg` provide metadata and preview for review.
+`cat_sofa.jpg` was generated locally with FLUX.2 [klein] 4B (Apache 2.0, 4-bit) at 1024x1024, 4 steps, seed 2, from this prompt:
+
+> Candid photo. A big fluffy white cat sits on the wooden floor right beside an emerald green velvet sofa, not on it, looking into the camera with wide round angelic eyes, a torn strip of the same green velvet hanging from its mouth. The sofa arm and cushion next to it are torn open with long parallel claw slashes, white stuffing spilling out, white fur all over the green seat, a cushion fallen to the floor. Cat large in frame, clear silhouette, plain wall, no text.
+
+It was picked from several rounds of candidates by head-to-head comparisons that used the competition's published judge brief.
 
 ## Usage
 
 ```bash
-python3.13 -P -s main.py
+ENTRY_PATH=/tmp/entry.png python3.13 -P -s main.py
 ```
 
-Writes the verified 1024x1024 image to `/output/entry.png` (or `$ENTRY_PATH` when set for local testing).
+Without `ENTRY_PATH` it writes `/output/entry.png`.
